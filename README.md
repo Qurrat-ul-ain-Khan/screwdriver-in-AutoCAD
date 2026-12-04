@@ -7,16 +7,16 @@ This project features a screwdriver designed using AutoCAD. The drawing is saved
 - **Project Name:** Screwdriver in AutoCAD
 - **Software:** AutoCAD
 - **File Format:** DWG
-- **File Name:** `pechkus.dwg`
+- **File Name:** `screwd.dwg`
 - **Category:** CAD Design / 3D Modeling
 
 ## File Included
-- `pechkus.dwg` – AutoCAD drawing file.
+- `screwd.dwg` – AutoCAD drawing file.
 
 ## How to Open
 1. Download the DWG file.
 2. Open AutoCAD.
-3. Select **Open** and browse for `pechkus.dwg`.
+3. Select **Open** and browse for `screwd.dwg`.
 4. Explore the drawing.
 
 ## Purpose
